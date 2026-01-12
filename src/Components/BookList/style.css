@@ -1,0 +1,7 @@
+.books {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  height: 183vh;
+  align-content: space-between;
+}
